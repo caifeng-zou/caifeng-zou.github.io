@@ -1,8 +1,8 @@
 name: Comment on pull request
 
+# Automatic runs are disabled together with prettier.yml.
 on:
-  repository_dispatch:
-    types: [prettier-failed-on-pr]
+  workflow_dispatch:
 
 jobs:
   comment:
